@@ -1,0 +1,6 @@
+@OldProspector_HostAddress = http://localhost:5225
+
+GET {{OldProspector_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
